@@ -28,11 +28,13 @@ console.log(newarr)
 console.log(typeof newarr);
 
 //slice -> copy refrence and not add last value
-console.log(myarr.slice(1,3))
-console.log(myarr)
+const myn = myarr.slice(1,3)
+console.log(myn)
+console.log("A",myarr)
 //splice ->  changes in orignal array and remove values & also add last values
-console.log(myarr.splice(1,3))
-console.log(myarr)
+const myn2 = myarr.splice(1,3)
+console.log(myn2);
+console.log("b",myarr)
 
 
 
